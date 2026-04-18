@@ -4,8 +4,6 @@ dist/
 **/_tree-sitter/
 *.log
 .DS_Store
-.env
-.env.local
 *.tmp
 *.temp
 .install-version
@@ -38,3 +36,8 @@ src/ui/viewer.html
 
 # Local contribution analysis (not part of upstream)
 CONTRIB_NOTES.md
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat

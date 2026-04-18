@@ -5,6 +5,8 @@ from datetime import datetime
 import os
 import subprocess
 
+import utils.transport
+import utils.session
 def extract_xml_blocks(text):
     """Extract complete XML blocks from text"""
     xml_patterns = [
